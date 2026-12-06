@@ -4,10 +4,10 @@
     <title>パーソナル朝刊</title>
     <description>Amazon Echo読み上げ用のパーソナル朝刊です。</description>
     <language>ja-jp</language>
-    <lastBuildDate>Sat, 05 Dec 2026 11:46:23 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:04:02 +0900</lastBuildDate>
     <item>
-      <title>パーソナル朝刊 2026-12-05</title>
-      <description>パーソナル朝刊、2026年12月5日（土）です。
+      <title>パーソナル朝刊 2026-12-06</title>
+      <description>パーソナル朝刊、2026年12月6日（日）です。
 
 投資信託です。
 - eMAXIS Slim全世界株式(オール･カントリー)は現在37,156円、最高値との差は-4.77パーセントです。
@@ -24,8 +24,8 @@
 - NASDAQは24,186.78、前日比-586.24、-2.37パーセントです。
 - SOX指数は9,362.48、前日比-639.81、-6.40パーセントです。
 - 恐怖指数は21.67、前日比+3.21、+17.39パーセントです。</description>
-      <pubDate>Sat, 05 Dec 2026 11:46:23 +0900</pubDate>
-      <guid isPermaLink="false">morning-report-2026-12-05</guid>
+      <pubDate>Sun, 06 Dec 2026 11:04:02 +0900</pubDate>
+      <guid isPermaLink="false">morning-report-2026-12-06</guid>
     </item>
   </channel>
 </rss>
