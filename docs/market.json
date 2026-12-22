@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-21T09:13:02+09:00",
+  "generated_at": "2026-12-22T11:33:19+09:00",
   "indexes": [
     {
       "name": "日経平均",
-      "value": 60482
+      "value": 61536
     },
     {
       "name": "S&P 500",
-      "value": 7301
+      "value": 7349
     },
     {
       "name": "NASDAQ",
-      "value": 24888
+      "value": 25017
     },
     {
       "name": "SOX指数",
-      "value": 10194
+      "value": 10125
     },
     {
       "name": "恐怖指数",
@@ -25,30 +25,30 @@
   "funds": [
     {
       "name": "eMAXIS Slim全世界株式(オール･カントリー)",
-      "value": 36039.0,
-      "ratio_to_high_pct": -7.64
+      "value": 36564.0,
+      "ratio_to_high_pct": -6.29
     },
     {
       "name": "eMAXIS Slim米国株式(S&P500)",
-      "value": 42854.0,
-      "ratio_to_high_pct": -6.28
+      "value": 43584.0,
+      "ratio_to_high_pct": -4.69
     },
     {
       "name": "iFreeNEXT全世界半導体株インデックス",
-      "value": 13700.0,
-      "ratio_to_high_pct": -28.85
+      "value": 13787.0,
+      "ratio_to_high_pct": -28.4
     },
     {
       "name": "一歩先いくUSテック・トップ20インデックス",
-      "value": 19250.0,
-      "ratio_to_high_pct": -9.42
+      "value": 20111.0,
+      "ratio_to_high_pct": -5.37
     }
   ],
   "stocks": [
     {
       "name": "DRAM",
-      "value": 41.959999084472656,
-      "day_change_pct": -5.5
+      "value": 42.060001373291016,
+      "day_change_pct": 0.24
     }
   ]
 }
