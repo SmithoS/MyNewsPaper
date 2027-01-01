@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-31T10:30:19+09:00",
+  "generated_at": "2027-01-01T10:47:47+09:00",
   "indexes": [
     {
       "name": "日経平均",
-      "value": 60755
+      "value": 61060
     },
     {
       "name": "S&P 500",
-      "value": 7331
+      "value": 7265
     },
     {
       "name": "NASDAQ",
-      "value": 24729
+      "value": 24493
     },
     {
       "name": "SOX指数",
-      "value": 9491
+      "value": 9339
     },
     {
       "name": "恐怖指数",
-      "value": 16
+      "value": 17
     }
   ],
   "funds": [
@@ -47,8 +47,8 @@
   "stocks": [
     {
       "name": "DRAM",
-      "value": 38.970001220703125,
-      "day_change_pct": -2.5
+      "value": 37.689998626708984,
+      "day_change_pct": -3.28
     }
   ]
 }
