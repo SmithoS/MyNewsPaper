@@ -4,10 +4,10 @@
     <title>パーソナル朝刊</title>
     <description>Amazon Echo読み上げ用のパーソナル朝刊です。</description>
     <language>ja-jp</language>
-    <lastBuildDate>Fri, 01 Jan 2027 10:47:47 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:49:27 +0900</lastBuildDate>
     <item>
-      <title>パーソナル朝刊 2027-01-01</title>
-      <description>パーソナル朝刊、2027年1月1日（金）です。
+      <title>パーソナル朝刊 2027-01-02</title>
+      <description>パーソナル朝刊、2027年1月2日（土）です。
 
 投資信託です。
 - eMAXIS Slim全世界株式(オール･カントリー)は現在37,329円、最高値との差は-4.33パーセントです。
@@ -16,7 +16,7 @@
 - 一歩先いくUSテック・トップ20インデックスは現在20,126円、最高値との差は-5.30パーセントです。
 
 株価です。
-- DRAMは37.69、前日比-1.28、-3.28パーセントです。
+- DRAMは37.32、前日比-0.37、-0.98パーセントです。
 
 指数です。
 - 日経平均は61,060.46、前日比+304.65、+0.50パーセントです。
@@ -24,8 +24,8 @@
 - NASDAQは24,493.17、前日比-236.65、-0.96パーセントです。
 - SOX指数は9,339.92、前日比-151.43、-1.60パーセントです。
 - 恐怖指数は17.69、前日比+0.87、+5.17パーセントです。</description>
-      <pubDate>Fri, 01 Jan 2027 10:47:47 +0900</pubDate>
-      <guid isPermaLink="false">morning-report-2027-01-01</guid>
+      <pubDate>Sat, 02 Jan 2027 10:49:27 +0900</pubDate>
+      <guid isPermaLink="false">morning-report-2027-01-02</guid>
     </item>
   </channel>
 </rss>

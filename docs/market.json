@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:47:47+09:00",
+  "generated_at": "2027-01-02T10:49:27+09:00",
   "indexes": [
     {
       "name": "日経平均",
@@ -47,8 +47,8 @@
   "stocks": [
     {
       "name": "DRAM",
-      "value": 37.689998626708984,
-      "day_change_pct": -3.28
+      "value": 37.31999969482422,
+      "day_change_pct": -0.98
     }
   ]
 }
